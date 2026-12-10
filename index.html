@@ -63,7 +63,7 @@
       padding-left: 20px;
     }
     .project-card h2 {
-      color:#003366;
+      color: #003366;
       margin-top: 0;
     }
 
@@ -122,11 +122,11 @@
 
 <header>
   <h1 id="author-name">Jules Pariente</h1>
-  <h2 id="author-title">Master IREF Graduate  – University of Bordeaux</h2>
+  <h2 id="author-title">Master IREF Graduate – University of Bordeaux</h2>
   <h3 id="author-keywords">Risk Analysis, Modeling, Statistics, Scoring, Value at Risk</h3>
   
   <div class="header-links">
-    <h4><a id="link-cv" href="assets/Resume_Pariente.pdf" target="_blank">Curriculum Vitae (FR)</a></h4>
+    <h4><a id="link-cv" href="assets/CV_PARIENTE_EN_DEC26.pdf" target="_blank" download="CV_PARIENTE_EN_DEC26.pdf">Curriculum Vitae (EN)</a></h4>
     <div class="separator-line">-----------------------</div>
     <h4><a href="https://www.linkedin.com/in/jules-pariente" target="_blank">LinkedIn</a></h4>
   </div>
@@ -155,10 +155,10 @@
     <span id="p2-steps">- <strong>Property Verification:</strong> Analysis of the 8 statistical facts (stationarity, skewness, kurtosis, seasonality, etc.).<br>- <strong>Linear Modeling:</strong> Identification and estimation of an <strong>ARMA</strong> model to capture weak linear dependence in returns.<br>- <strong>Volatility Modeling:</strong> Selection of an <strong>EGARCH(1,1)</strong> model to capture volatility clustering and leverage effects.<br>- <strong>Shock Distribution:</strong> Utilizing the <strong>GHYP Distribution</strong> (Generalized Hyperbolic) to model residual kurtosis and heavy tails.<br>- <strong>Seasonality Analysis:</strong> Examination of statistics by day of the week and month, revealing <strong>Strong Daily Seasonality</strong> (Monday being the most volatile).<br>- <strong>Backtesting & VaR:</strong> Value-at-Risk estimation and validation through coverage (Kupiec) and independence (Christoffersen) tests.</span>
   </p>
   <p><strong id="p2-label-files">Project Files:</strong><br>
-    - <a href="assets/Rapport_Complet_Analyse_Risque_RIG.pdf" target="_blank" id="p2-f1">Full Report & Appendices (PDF)</a><br>
-    - <a href="assets/RTE_RIG.Rmd" target="_blank" id="p2-f2">R Code - Estimation Sample Analysis (RMarkdown)</a><br>
-    - <a href="assets/RTT_RIG.Rmd" target="_blank" id="p2-f3">R Code - Test Sample Analysis (RMarkdown)</a><br>
-    - <a href="assets/Code_Projet_Propre.R" target="_blank" id="p2-f4">R Code - GARCH Modeling & Backtesting (R Script)</a>
+- <a href="assets/Rapport_Complet_Analyse_Risque_RIG.pdf" target="_blank" id="p2-f1">Full Report & Appendices (PDF)</a><br>
+- <a href="assets/RTE_RIG.Rmd" target="_blank" id="p2-f2">R Code - Estimation Sample Analysis (RMarkdown)</a><br>
+- <a href="assets/RTT_RIG.Rmd" target="_blank" id="p2-f3">R Code - Test Sample Analysis (RMarkdown)</a><br>
+- <a href="assets/Code_Projet_Propre.R" target="_blank" id="p2-f4">R Code - GARCH Modeling & Backtesting (R Script)</a>
   </p>
 </div>
 
@@ -174,10 +174,10 @@
     <span id="p3-visu">- Player Entry<br>- Make an Offer<br>- Player Search<br>- Budget Tracking</span>
   </p>
   <p><strong id="p3-label-files">Project Files:</strong><br>
-    - <a href="assets/ProjetVBAMercato.xlsm" target="_blank" id="p3-f1">Download Excel File</a><br>
-    - <a href="assets/ProjetVBAMercato.pdf" target="_blank" id="p3-f2">Download PDF</a>
+- <a href="assets/ProjetVBAMercato.xlsm" target="_blank" id="p3-f1">Download Excel File</a><br>
+- <a href="assets/ProjetVBAMercato.pdf" target="_blank" id="p3-f2">Download PDF</a>
   </p>
-  <p><strong id="p3-label-authors">Co-authors:</strong> Maisonnave Nathan, Lamaison Enzo, M1 IREF.</p>
+  <p><strong id="p3-label-authors">Co-authors:</strong> <span id="p3-authors">Maisonnave Nathan, Lamaison Enzo, M1 IREF.</span></p>
 </div>
 
 <!-- Projet 4 -->
@@ -188,9 +188,9 @@
   <p><strong id="p4-label-steps">Key Steps:</strong><br>
     <span id="p4-steps">- Data retrieval via BeautifulSoup (webscraping)<br>- Data cleaning and enrichment using pandas<br>- Statistical visualization with matplotlib and seaborn<br>- Rankings by power, type, and balance</span>
   </p>
-  <p><strong id="p4-label-visu">Visualization:</strong> <span id="p4-visu">A high-definition map of the Kanto region was integrated to visually contextualize the results.</span> <a id="p4-link-map" href="assets/kanto_map.png" target="_blank">View the map</a></p>
+  <p><strong id="p4-label-visu">Visualization:</strong> <span id="p4-visu-text">A high-definition map of the Kanto region was integrated to visually contextualize the results.</span> <a id="p4-link-map" href="assets/kanto_map.png" target="_blank">View the map</a></p>
   <p><strong id="p4-label-files">Project Files:</strong> <a id="p4-link-notebook" href="assets/Projet_OUTINFO.ipynb" target="_blank">Download the notebook</a></p>
-  <p><strong id="p4-label-authors">Co-authors:</strong> Faidy Robin, M1 IREF</p>
+  <p><strong id="p4-label-authors">Co-authors:</strong> <span id="p4-authors">Faidy Robin, M1 IREF</span></p>
 </div>
 
 <!-- Projet 5 -->
@@ -212,9 +212,11 @@
 <script>
   const translations = {
     fr: {
-      authorTitle: "Étudiant M2 IREF – Université de Bordeaux",
+      authorTitle: "Diplômé du Master IREF – Université de Bordeaux",
       authorKeywords: "Analyse de risques, Modélisation, Statistiques, Scoring, Value at Risk",
-      linkCv: "Curriculum Vitae",
+      linkCv: "Curriculum Vitae (FR)",
+      cvHref: "assets/CV_PARIENTE_FR_DEC26.pdf",
+      cvDownload: "CV_PARIENTE_FR_DEC26.pdf",
       
       labelSubject: "Sujet :",
       labelDesc: "Description :",
@@ -248,7 +250,7 @@
       
       p3Title: "Gestion d'un Mercato Footballistique – Projet VBA Excel",
       p3Subject: "Simuler de manière réaliste les opérations de transfert de joueurs tout en respectant des contraintes budgétaires propres à chaque club de football professionnel.",
-      p3Desc: "Ce projet est une application VBA développée dans Excel pour imiter un outil de gestion de mercato. L'objectif principal était de modéliser la mécanique complète des transferts et d'assurer un suivi financier rigoureux. L'application gère une base de données de joueurs , permet la saisie d'offres de transfert, et ajuste automatiquement les budgets des clubs acheteurs et vendeurs de manière fidèle aux logiques financières réelles du football.",
+      p3Desc: "Ce projet est une application VBA développée dans Excel pour imiter un outil de gestion de mercato. L'objectif principal était de modéliser la mécanique complète des transferts et d'assurer un suivi financier rigoureux. L'application gère une base de données de joueurs, permet la saisie d'offres de transfert, et ajuste automatiquement les budgets des clubs acheteurs et vendeurs de manière fidèle aux logiques financières réelles du football.",
       p3Steps: "- Base de Données Joueurs : Construction d'une base de données centralisant le nom, poste, âge, club, valeur marchande et statut (à vendre, ciblé, etc.). Alimentation par importation Excel ou UserForm.<br>- Gestion des Transferts : Développement d'un UserForm (\"Faire une offre\") pour enregistrer les transactions. L'opération met à jour l'affiliation du joueur et impacte les budgets.<br>- Règles de Réalisme : Intégration d'une contrainte empêchant les offres inférieures à 90% de la valeur marchande du joueur.<br>- Suivi Budgétaire : Création d'une feuille \"Budgets clubs\" avec budget initial, calcul automatique des ventes/achats/salaires, et alerte visuelle (couleur rouge) si le budget devient négatif.<br>- Historique et Recherche : Mise en place d'un système d'historique des transferts et d'un outil de recherche multicritère de joueurs via UserForms.",
       p3Visu: "- Saisie de Joueur<br>- Faire une Offre<br>- Recherche de Joueurs<br>- Suivi Budget",
       p3F1: "Télécharger le fichier Excel",
@@ -272,9 +274,11 @@
       p5Footer: "Réalisé sous la direction de Mme Gagnou, Université de Bordeaux, 2022"
     },
     en: {
-      authorTitle: "M2 IREF Student – University of Bordeaux",
+      authorTitle: "Master IREF Graduate – University of Bordeaux",
       authorKeywords: "Risk Analysis, Modeling, Statistics, Scoring, Value at Risk",
       linkCv: "Curriculum Vitae (EN)",
+      cvHref: "assets/CV_PARIENTE_EN_DEC26.pdf",
+      cvDownload: "CV_PARIENTE_EN_DEC26.pdf",
       
       labelSubject: "Subject:",
       labelDesc: "Description:",
@@ -334,12 +338,17 @@
   };
 
   function applyLanguage(lang) {
-    const t = translations[lang];
-    
-    // Header
+    const t = translations[lang] || translations.en;
+    document.documentElement.lang = lang;
+
+    // Header & CV
     document.getElementById('author-title').textContent = t.authorTitle;
     document.getElementById('author-keywords').textContent = t.authorKeywords;
-    document.getElementById('link-cv').textContent = t.linkCv;
+    
+    const cvLink = document.getElementById('link-cv');
+    cvLink.textContent = t.linkCv;
+    cvLink.href = t.cvHref;
+    cvLink.setAttribute('download', t.cvDownload);
 
     // Labels communs
     document.querySelectorAll('[id$="-label-subject"]').forEach(el => el.textContent = t.labelSubject);
@@ -352,9 +361,9 @@
     document.querySelectorAll('[id$="-label-authors"]').forEach(el => el.textContent = t.labelAuthors);
     
     // Ajustements labels spécifiques
-    if(document.getElementById('p3-label-visu')) document.getElementById('p3-label-visu').textContent = t.labelVisuKeys;
-    if(document.getElementById('p4-label-visu')) document.getElementById('p4-label-visu').textContent = t.labelVisu;
-    if(document.getElementById('p5-label-authors')) document.getElementById('p5-label-authors').textContent = t.labelAutrices;
+    if (document.getElementById('p3-label-visu')) document.getElementById('p3-label-visu').textContent = t.labelVisuKeys;
+    if (document.getElementById('p4-label-visu')) document.getElementById('p4-label-visu').textContent = t.labelVisu;
+    if (document.getElementById('p5-label-authors')) document.getElementById('p5-label-authors').textContent = t.labelAutrices;
 
     // Projet 1
     document.getElementById('p1-title').textContent = t.p1Title;
@@ -384,17 +393,17 @@
     document.getElementById('p3-visu').innerHTML = t.p3Visu;
     document.getElementById('p3-f1').textContent = t.p3F1;
     document.getElementById('p3-f2').textContent = t.p3F2;
-    document.getElementById('p3-label-authors').nextSibling.textContent = " " + t.p3Authors;
+    document.getElementById('p3-authors').textContent = t.p3Authors;
 
     // Projet 4
     document.getElementById('p4-title').textContent = t.p4Title;
     document.getElementById('p4-subject').textContent = t.p4Subject;
     document.getElementById('p4-desc').innerHTML = t.p4Desc;
     document.getElementById('p4-steps').innerHTML = t.p4Steps;
-    document.getElementById('p4-visu').childNodes[0].textContent = t.p4VisuText + " ";
+    document.getElementById('p4-visu-text').textContent = t.p4VisuText;
     document.getElementById('p4-link-map').textContent = t.p4LinkMap;
     document.getElementById('p4-link-notebook').textContent = t.p4LinkNotebook;
-    document.getElementById('p4-label-authors').nextSibling.textContent = " " + t.p4Authors;
+    document.getElementById('p4-authors').textContent = t.p4Authors;
 
     // Projet 5
     document.getElementById('p5-title').textContent = t.p5Title;
@@ -403,26 +412,26 @@
     document.getElementById('p5-steps').innerHTML = t.p5Steps;
     document.getElementById('p5-link-doc').textContent = t.p5LinkDoc;
     document.getElementById('p5-footer').textContent = t.p5Footer;
-    
-    // Mettre à jour l'attribut global HTML lang
-    document.documentElement.lang = lang;
 
-    // Mettre à jour la bordure active sur le bon drapeau
-    document.querySelectorAll('.flag-btn').forEach(btn => btn.classList.remove('active'));
-    document.getElementById(`btn-${lang}`).classList.add('active');
+    // Mise à jour visuelle des boutons drapeaux
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
   }
 
-  // Fonction appelée au clic sur un drapeau
   function changeLanguage(lang) {
-    localStorage.setItem('portfolio-lang', lang);
+    try {
+      localStorage.setItem('selectedLanguage', lang);
+    } catch (e) {}
     applyLanguage(lang);
   }
 
-  // Au chargement initial : anglais par défaut (sauf si un choix fr a été mémorisé auparavant)
-  const savedLang = localStorage.getItem('portfolio-lang');
-  const defaultLang = savedLang || 'en';
-
-  applyLanguage(defaultLang);
+  document.addEventListener('DOMContentLoaded', () => {
+    let savedLang = 'en';
+    try {
+      savedLang = localStorage.getItem('selectedLanguage') || 'en';
+    } catch (e) {}
+    applyLanguage(savedLang);
+  });
 </script>
 
 </body>
